@@ -1,5 +1,5 @@
-## Welcome to the Greaseweazle-F7-Plus wiki!
-![F7 Plus Board](https://github.com/aerobaticant/Greaseweazle-F7-Plus/blob/master/Greaseweazle_F7_Plus_White_Labelled.png)
+## Welcome to the Greaseweazle-F7-Plus Wiki!
+![F7 Plus Board](https://github.com/aerobaticant/Greaseweazle-F7-Plus/blob/master/Greaseweazle_F7_Plus_V2_White_Labelled.png)
 The F7 Plus is a variation of Keir Fraser's Greaseweazle F7 and uses the same firmware and software.
 
 There are a number of differences from the original F7:
